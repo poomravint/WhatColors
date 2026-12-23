@@ -2,7 +2,7 @@
 
 A responsive, offline-first web edition of the color-guessing party board game inspired by *Hues and Cues*, built as a standalone app for PC, tablet, and mobile devices with no backend or real-time networking required.
 
-**Repository & Demo:** https://github.com/poomravint/WhatColors
+**Repository & Demo:** https://poomravint.github.io/WhatColors/
 
 ## Features
 
